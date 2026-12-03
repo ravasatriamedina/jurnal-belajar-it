@@ -1,0 +1,1 @@
+saya belajar menggunakan fitur History untuk melihat riwayat perubahan kode. Melalui History, saya dapat membandingkan baris kode lama dan baris kode baru, sehingga saya bisa mengetahui bagian mana yang telah diubah, ditambahkan, atau dihapus. Fitur ini membantu saya melacak revisi dan memahami perkembangan kode.
