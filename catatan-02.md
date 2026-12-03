@@ -1,1 +1,1 @@
-
+Pada materi 3.6, saya belajar menyimpan revisi menggunakan Git dengan perintah `git add` dan `git commit`. Saya juga belajar menulis pesan commit yang singkat, jelas, dan sesuai dengan perubahan yang dilakukan. Dengan begitu, setiap revisi dapat tersimpan dengan baik dan mudah dilacak jika ingin melihat atau mengembalikan perubahan sebelumnya.
